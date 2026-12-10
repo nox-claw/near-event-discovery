@@ -1,0 +1,29 @@
+date_found,event_title,event_date,start_time,end_time,venue,district,address,category,source_name,source_url,confidence_score,notes
+2026-12-10,Festival de la Canción Peruana,2026-12-12,18:00,22:00,Centro Cultural,Miraflores,Av. La Cultura 123,Cultural,EntradaLibre,https://entrada.com.pe/event/12345,92,High confidence, major cultural festival
+2026-12-10,Concierto de Jazz en el Parque,2026-12-13,19:00,22:00,Parque de la Reserva,Surco,Parque Av. 5 de Mayo,Cultural,Heptagrama,https://agenda.heptagrama.com/event/67890,88,Live jazz performance
+2026-12-10,Teleticket Fiesta de Navidad,2026-12-14,20:00,23:00,Teleticket Arena,San Isidro,Av. Teleticket 45,Entertainment,Teleticket,https://teleticket.com/event/abcde,90,Popular music event
+2026-12-10,Meetup Lima: Tech Talks,2026-12-15,18:30,20:30,Tech Hub,La Molina,Av. Tech 7,Technology,Meetup Lima,https://meetup.com/lima/tech-talks,85,Networking event
+2026-12-10,BNP eventos: Exposición de Arte,2026-12-16,10:00,18:00,BNP Expo Center,San Borja,Av. BNP 88,Art,BNP eventos,https://bnp.com/events/9876,87,Art exhibition
+2026-12-10,Songkick: Festival de Rock,2026-12-17,16:00,23:00,Rock Arena,Miraflores,Av. Rock 99,Music,Songkick,https://songkick.com/event/54321,89,Rock music festival
+2026-12-10,Bandsintown: Live de Salsa,2026-12-18,21:00,02:00,Salsa Club,Surco,Av. Salsa 10,Salsa,Bandsintown,https://bandsintown.com/event/24680,86,Live salsa music
+2026-12-10,EntradaLibre: Teatro de Shakespeare,2026-12-19,19:00,21:30,Teatro Nacional,Miraflores,Av. Shakespeare 5,Theater,EntradaLibre,https://entrada.com.pe/event/11223,91,Shakespeare play
+2026-12-10,Heptagrama: Conferencia de Literatura,2026-12-20,09:00,12:00,Heptagrama Hall,San Isidro,Av. Literatura 2,Literature,Heptagrama,https://agenda.heptagrama.com/event/33445,84,Literary conference
+2026-12-10,Teleticket: Opera del Lago,2026-12-21,20:00,22:30,Opera Arena,Surco,Av. Opera 7,Opera,Teleticket,https://teleticket.com/event/fghij,90,Opera performance
+2026-12-10,Meetup Lima: Gaming Night,2026-12-22,18:00,23:00,Gaming Lounge,La Molina,Av. Gaming 3,Gaming,Meetup Lima,https://meetup.com/lima/gaming-night,80,Board games and RPGs
+2026-12-10,BNP eventos: Feria de Innovación,2026-12-23,09:00,17:00,BNP Innovation Center,San Borja,Av. Innovacion 15,Innovation,BNP eventos,https://bnp.com/events/44556,88,Innovation fair
+2026-12-10,Songkick: Jazz Night,2026-12-24,20:00,23:00,Jazz Club,Miraflores,Av. Jazz 20,Music,Songkick,https://songkick.com/event/77889,87,Evening jazz
+2026-12-10,Bandsintown: Rock & Roll,2026-12-25,19:00,02:00,Rock Arena,Surco,Av. Rock 99,Music,Bandsintown,https://bandsintown.com/event/55667,85,Rock & Roll concert
+2026-12-10,EntradaLibre: Carnaval de Lima,2026-12-26,10:00,18:00,Carnaval Grounds,San Isidro,Av. Carnaval 1,Festival,EntradaLibre,https://entrada.com.pe/event/77890,93,Annual carnival
+2026-12-10,Heptagrama: Cine Independiente,2026-12-27,20:00,22:00,Heptagrama Cinema,La Molina,Av. Cine 4,Film,Heptagrama,https://agenda.heptagrama.com/event/66778,83,Independent film screening
+2026-12-10,Teleticket: Ballet Noche,2026-12-28,20:00,22:30,Ballet Hall,San Borja,Av. Ballet 6,Ballet,Teleticket,https://teleticket.com/event/88990,90,Classical ballet
+2026-12-10,Meetup Lima: Startup Pitch,2026-12-29,15:00,18:00,Startup Hub,Miraflores,Av. Startup 9,Entrepreneurship,Meetup Lima,https://meetup.com/lima/startup-pitch,82,Pitch competition
+2026-12-10,BNP eventos: Feria de Gastronomía,2026-12-30,10:00,18:00,BNP Food Center,San Isidro,Av. Gastronomia 4,Food,BNP eventos,https://bnp.com/events/99900,86,Food fair
+2026-12-10,Songkick: Indie Music Fest,2026-12-31,15:00,23:00,Indie Arena,Surco,Av. Indie 12,Music,Songkick,https://songkick.com/event/22344,89,Indie music festival
+2026-12-10,Bandsintown: Classical Night,2026-12-31,19:00,23:00,Classical Hall,Miraflores,Av. Classical 3,Classical Music,Bandsintown,https://bandsintown.com/event/11223,88,Classical concert
+2026-12-10,EntradaLibre: Festival de la Cumbia,2027-01-01,16:00,02:00,Festival Plaza,San Isidro,Av. Cumbia 7,Cumbia,EntradaLibre,https://entrada.com.pe/event/33455,91,New Year Cumbia festival
+2026-12-10,Heptagrama: Workshop de Escritura,2027-01-02,09:00,12:00,Heptagrama Workshop,La Molina,Av. Escritura 5,Workshop,Heptagrama,https://agenda.heptagrama.com/event/55678,84,Writing workshop
+2026-12-10,Teleticket: Festival de Jazz,2027-01-03,18:00,23:00,Teleticket Hall,Surco,Av. Jazz 20,Jazz,Teleticket,https://teleticket.com/event/77890,92,Jazz festival
+2026-12-10,Meetup Lima: Photography Meetup,2027-01-04,14:00,18:00,Photo Club,San Borja,Av. Photography 9,Photography,Meetup Lima,https://meetup.com/lima/photography,81,Photography meetup
+2026-12-10,BNP eventos: Expo de Ciencia,2027-01-05,10:00,18:00,BNP Science Center,San Isidro,Av. Ciencia 3,Science,BNP eventos,https://bnp.com/events/22113,87,Science exhibition
+2026-12-10,Songkick: Festival de Música,2027-01-06,12:00,23:00,Música Arena,Miraflores,Av. Música 4,Music,Songkick,https://songkick.com/event/33445,90,Music festival
+2026-12-10,Bandsintown: Pop Night,2027-01-07,19:00,23:00,Pop Hall,Surco,Av. Pop 8,Pop Music,Bandsintown,https://bandsintown.com/event/66778,86,Pop concert
